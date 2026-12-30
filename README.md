@@ -8,6 +8,8 @@
 
 I build **AWS infrastructure** and develop **AI agents** in Python with **Strands Agents**. I use **Amazon Bedrock** for model inference and **Amazon Bedrock AgentCore** to run agents on AWS.
 
+I published [`tiktok_login` on pub.dev](https://pub.dev/packages/tiktok_login), a Flutter plugin that brings TikTok Login Kit to Android and iOS.
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,python,ts,nodejs,flutter,dart,js,java,firebase&amp;theme=dark" alt="AWS, Python, TypeScript, Node.js, Flutter, Dart, JavaScript, Java, and Firebase">
 </p>
