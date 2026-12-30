@@ -1,25 +1,17 @@
-### Hi there! 
+# Oi, sou o Leonardo Campos 👋
 
-My name is Leonardo, Dev FullStack 😎
+Sou desenvolvedor full stack. Crio aplicativos com **Flutter e Dart**, desenvolvo APIs com **Node.js e TypeScript** e uso **Python** para automatizar tarefas.
 
-[![Linkedin](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/leonardo-campos-654228236/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/castrolleo_/)
+Gosto de cuidar dos detalhes que fazem diferença no uso de um app, desde a forma como um campo aceita valores em reais até o que aparece na tela enquanto uma foto carrega.
 
-### Tecnologias que pratico no meu dia a dia
+### Projetos em destaque
 
-<div>
-<img src="https://img.shields.io/badge/node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white&logo=python&logoColor=ffdd54&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?logo=TypeScript&logoColor=FFF&style=flat-square&logo=python&logoColor=ffdd54&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54&logo=html5&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
-</div>
- 
- ## Independente do que tenha que fazer, faça bem feito!
- 
- - Email: leonardocampos132@protonmail.com
+**[Utilitários para Flutter](https://github.com/lleo132/custom_functions_flutter/tree/main/lib)** · `Dart`  
+Reuni funções para formatar valores em reais, converter texto em números e personalizar a tela de erro de um app.
 
+**[BlurHash em lote](https://github.com/lleo132/blur-hash-bulk-convert)** · `Python`  
+Criei uma ferramenta de linha de comando que percorre pastas de imagens e salva os códigos BlurHash em um CSV. Com esses códigos, o app pode exibir uma prévia desfocada de cada foto enquanto ela carrega.
 
+---
 
+[LinkedIn](https://www.linkedin.com/in/leonardo-campos-654228236/) · [E-mail](mailto:leonardocampos132@protonmail.com) · [Instagram](https://www.instagram.com/castrolleo_/)
