@@ -6,7 +6,7 @@
   <a href="https://www.instagram.com/castrolleo_/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
 </p>
 
-I work on **AWS infrastructure** and build **AI agents**. I also develop **Flutter** apps and APIs with **Node.js and TypeScript**.
+I build **AWS infrastructure** and develop **AI agents** in Python with **Strands Agents**. I use **Amazon Bedrock** for model inference and **Amazon Bedrock AgentCore** to run agents on AWS.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=aws,python,ts,nodejs,flutter,dart,js,java,firebase&amp;theme=dark" alt="AWS, Python, TypeScript, Node.js, Flutter, Dart, JavaScript, Java, and Firebase">
