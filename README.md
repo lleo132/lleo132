@@ -1,17 +1,20 @@
-# Oi, sou o Leonardo Campos 👋
+<img src="assets/hero.svg" width="100%" alt="Leonardo Campos · Full Stack Developer · @lleo132">
 
-Sou desenvolvedor full stack. Crio aplicativos com **Flutter e Dart**, desenvolvo APIs com **Node.js e TypeScript** e uso **Python** para automatizar tarefas.
+<p align="center">
+  <a href="https://www.linkedin.com/in/leonardo-campos-654228236/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+  <a href="mailto:leonardocampos132@protonmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-6D4AFF?style=for-the-badge&amp;logo=protonmail&amp;logoColor=white"></a>
+  <a href="https://www.instagram.com/castrolleo_/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-C13584?style=for-the-badge&amp;logo=instagram&amp;logoColor=white"></a>
+</p>
 
-Gosto de cuidar dos detalhes que fazem diferença no uso de um app, desde a forma como um campo aceita valores em reais até o que aparece na tela enquanto uma foto carrega.
+Desenvolvo apps com **Flutter** e APIs com **Node.js e TypeScript**. Gosto de cuidar dos detalhes da interface, da animação que acompanha um toque à prévia de uma foto enquanto ela carrega.
 
-### Projetos em destaque
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,ts,nodejs,python,js,java,firebase&amp;theme=dark" alt="Flutter, Dart, TypeScript, Node.js, Python, JavaScript, Java e Firebase">
+</p>
 
-**[Utilitários para Flutter](https://github.com/lleo132/custom_functions_flutter/tree/main/lib)** · `Dart`  
-Reuni funções para formatar valores em reais, converter texto em números e personalizar a tela de erro de um app.
+### 🛠️ Projetos em destaque
 
-**[BlurHash em lote](https://github.com/lleo132/blur-hash-bulk-convert)** · `Python`  
-Criei uma ferramenta de linha de comando que percorre pastas de imagens e salva os códigos BlurHash em um CSV. Com esses códigos, o app pode exibir uma prévia desfocada de cada foto enquanto ela carrega.
+- **[BlurHash em lote](https://github.com/lleo132/blur-hash-bulk-convert)** · Ferramenta em Python que gera códigos para prévias desfocadas de imagens e exporta tudo em CSV.
+- **[Utilitários para Flutter](https://github.com/lleo132/custom_functions_flutter/tree/main/lib)** · Funções em Dart para formatar valores em reais, converter entradas e personalizar telas de erro.
 
----
-
-[LinkedIn](https://www.linkedin.com/in/leonardo-campos-654228236/) · [E-mail](mailto:leonardocampos132@protonmail.com) · [Instagram](https://www.instagram.com/castrolleo_/)
+<img src="assets/wave.svg" width="100%" alt="">
