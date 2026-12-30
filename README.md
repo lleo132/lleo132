@@ -12,9 +12,5 @@ Trabalho com **infraestrutura na AWS** e crio **agentes de IA**. Também desenvo
   <img src="https://skillicons.dev/icons?i=aws,python,ts,nodejs,flutter,dart,js,java,firebase&amp;theme=dark" alt="AWS, Python, TypeScript, Node.js, Flutter, Dart, JavaScript, Java e Firebase">
 </p>
 
-### 🛠️ Ferramentas que compartilho por aqui
-
-- **[BlurHash em lote](https://github.com/lleo132/blur-hash-bulk-convert)** · Ferramenta em Python que gera códigos para prévias desfocadas de imagens e exporta tudo em CSV.
-- **[Utilitários para Flutter](https://github.com/lleo132/custom_functions_flutter/tree/main/lib)** · Funções em Dart para formatar valores em reais, converter entradas e personalizar telas de erro.
 
 <img src="assets/wave.svg" width="100%" alt="">
